@@ -1,0 +1,8 @@
+prefix=/home/sav02/catkin_ws/install
+
+Name: robot_plant_model
+Description: Description of robot_plant_model
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

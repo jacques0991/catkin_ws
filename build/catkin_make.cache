@@ -1,0 +1,2 @@
+robot_plant_model
+-DCATKIN_DEVEL_PREFIX=/home/sav02/catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/home/sav02/catkin_ws/install -G Unix Makefiles
